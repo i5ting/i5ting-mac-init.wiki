@@ -19,3 +19,5 @@ ipcMain.handle('my-invokable-ipc', async (event, ...args) => {
   return result
 })
 ```
+
+- 不需要electron-reloader的原因是，umijs已经内置了hot reload
