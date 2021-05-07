@@ -21,3 +21,4 @@ ipcMain.handle('my-invokable-ipc', async (event, ...args) => {
 ```
 
 - 不需要electron-reloader的原因是，umijs已经内置了hot reload
+- reactdesktop这个ui库很有趣
